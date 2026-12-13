@@ -1,7 +1,5 @@
-# Mosaic4D: Ray-Anchored 4D Mesh Generation
+![Mosaic4D](assets/teaser.png)
 
-<p align="center">
-  <img src="assets/teaser.gif" alt="Mosaic4D teaser" width="100%">
-</p>
+# Mosaic4D: Ray-Anchored 4D Mesh Generation
 
 Code coming soon.
